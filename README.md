@@ -1,4 +1,4 @@
-# 🚀 **Flipkart GRiD 7.0 - Intelligent E-commerce Platform**
+# 🚀ShopSense-Intelligent-E-commerce-Search-Product-Discovery-Platform**
 
 > **Revolutionizing E-commerce with AI-Powered Search, Voice Recognition, and Environmental Sustainability**
 
@@ -447,8 +447,7 @@ We welcome contributions!
 ### **Development Setup**
 
 ```bash
-# Fork the repository
-git clone https://github.com/your-fork/flipkart-grid-7.0.git
+
 
 # Create feature branch
 git checkout -b feature/amazing-feature
