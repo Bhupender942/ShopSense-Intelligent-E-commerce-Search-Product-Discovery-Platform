@@ -2,13 +2,13 @@
 
 > **Revolutionizing E-commerce with AI-Powered Search, Voice Recognition, and Environmental Sustainability**
 
-[Demo Video](https://drive.google.com/file/d/1QKwYq-h50Dp19Aqhtmw6zo8gwk4i_-ez/view)
+
 
 ---
 
 ## 🎯 **Project Overview**
 
-**Flipkart GRiD 7.0** is a cutting-edge e-commerce platform that demonstrates the future of online shopping through **AI-powered search technology**, **multi-modal interaction**, and **environmental consciousness**. Built with modern web technologies, this project showcases advanced algorithms, real-time processing, and sustainable e-commerce practices.
+It is a cutting-edge e-commerce platform that demonstrates the future of online shopping through **AI-powered search technology**, **multi-modal interaction**, and **environmental consciousness**. Built with modern web technologies, this project showcases advanced algorithms, real-time processing, and sustainable e-commerce practices.
 
 ### 🌟 **Key Innovations**
 
@@ -415,7 +415,7 @@ npm run format.fix
 ## 📁 **Project Structure**
 
 ```
-Flipkart_GRiD_7.0/
+Shopsense/
 ├── 📁 client/                    # Frontend React application
 │   ├── 📁 components/           # Reusable UI components
 │   │   ├── 📁 ui/              # Base UI components (Radix UI)
